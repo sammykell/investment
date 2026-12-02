@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Military banking dashboard educational demonstration">
+    <title>Association of Military | Banks of America</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- EDUCATIONAL NOTICE -->
+    <div class="demo-banner">
+        🗽Association of Military Banks of America
+    </div>
+
+
+    <!-- DASHBOARD LAYOUT -->
+    <div class="dashboard-container">
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+            <div class="sidebar-brand">
+
+                <div class="brand-icon">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+
+                <div>
+                    <h2>MILITARY BANKING</h2>
+                    <span>ACCOUNT</span>
+                </div>
+
+            </div>
+
+
+            <!-- USER PROFILE -->
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="profile-details">
+                    <h3>Alexander Morgan</h3>
+                    <span>NAME</span>
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+            <nav class="sidebar-navigation">
+
+                <p class="nav-heading">MAIN MENU</p>
+
+                <a href="#overview" class="nav-link active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#accounts" class="nav-link">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>My Accounts</span>
+                </a>
+
+                <a href="#transactions" class="nav-link">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Transactions</span>
+                </a>
+
+                <a href="#transfers" class="nav-link">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                    <span>Transfers</span>
+                </a>
+
+                <a href="#deposits" class="nav-link">
+                    <i class="fa-solid fa-money-bill-transfer"></i>
+                    <span>Deposits</span>
+                </a>
+
+
+                <p class="nav-heading">ACCOUNT</p>
+
+                <a href="#statements" class="nav-link">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <span>Statements</span>
+                </a>
+
+                <a href="#profile" class="nav-link">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="#settings" class="nav-link">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR FOOTER -->
+            <div class="sidebar-footer">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Website
+                </a>
+
+                <a href="login.html">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Exit Account
+                </a>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- TOP HEADER -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div>
+                        <h2>Account Overview</h2>
+                        <p>Manage your investment account</p>
+                    </div>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="notification-btn" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="topbar-user">
+                        <div class="topbar-avatar">AM</div>
+
+                        <div>
+                            <h4>Alexander Morgan</h4>
+                            <span>Account</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- DASHBOARD CONTENT -->
+            <div class="dashboard-content">
+
+
+                <!-- WELCOME -->
+                <section class="welcome-section" id="overview">
+
+                    <div>
+                        <h1>Good Morning, Alexander 👋</h1>
+
+                        <p>
+                            Here's an overview of your
+                            investment banking activity.
+                        </p>
+                    </div>
+
+                    <div class="date-display">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>December 2, 2026</span>
+                    </div>
+
+                </section>
+
+
+
+                <!-- BALANCE CARDS -->
+                <section class="balance-grid">
+
+
+                    <!-- TOTAL BALANCE -->
+                    <div class="balance-card total-balance">
+
+                        <div class="card-top">
+                            <span>Total Available Balance</span>
+
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+
+                        <h2>$486,560.00</h2>
+
+                        <div class="balance-footer">
+                            <span>USD · account</span>
+
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CHECKING -->
+                    <div class="balance-card">
+
+                        <div class="card-top">
+                            <span>Checking Account</span>
+
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+
+                        <h2>$300,500.00</h2>
+
+                        <div class="balance-footer">
+                            <span>account •••• 4821</span>
+                            <span class="status">Active</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SAVINGS -->
+                    <div class="balance-card">
+
+                        <div class="card-top">
+                            <span>Savings Account</span>
+
+                            <i class="fa-solid fa-piggy-bank"></i>
+                        </div>
+
+                        <h2>$168,250.00</h2>
+
+                        <div class="balance-footer">
+                            <span>account •••• 7392</span>
+                            <span class="status">pending</span>
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+
+
+                <!-- RECENT ACTIVITY CARDS -->
+                <section class="activity-grid">
+
+
+                    <!-- LAST DEPOSIT -->
+                    <div class="activity-card">
+
+                        <div class="activity-heading">
+
+                            <div class="activity-icon deposit-icon">
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </div>
+
+                            <span>LAST DEPOSIT</span>
+
+                        </div>
+
+                        <h2 class="positive-amount">
+                            +$20,000.00
+                        </h2>
+
+                        <p>incoming deposit</p>
+
+                        <div class="activity-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            December 1, 2026 · 10:35 AM
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- LAST TRANSFER -->
+                    <div class="activity-card">
+
+                        <div class="activity-heading">
+
+                            <div class="activity-icon transfer-icon">
+                                <i class="fa-solid fa-arrow-up"></i>
+                            </div>
+
+                            <span>LAST TRANSFER</span>
+
+                        </div>
+
+                        <h2 class="negative-amount">
+                            -$850.00
+                        </h2>
+
+                        <p>outgoing transfer</p>
+
+                        <div class="activity-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            November 30, 2026 · 2:15 PM
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+
+
+                <!-- QUICK ACTIONS -->
+                <section class="quick-actions" id="transfers">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Quick Actions</h2>
+                            <p>Explore the available account features</p>
+                        </div>
+                    </div>
+
+
+                    <div class="action-grid">
+
+                        <button class="action-button" type="button" onclick="openTransferAmount()">
+                            <i class="fas fa-exchange-alt"></i>
+                            <span>Transfer Funds</span>
+                        </button>
+
+
+                        <button class="action-button" type="button" disabled>
+
+                            <i class="fa-solid fa-money-bill-wave"></i>
+
+                            <span>Make Deposit</span>
+
+                        </button>
+
+
+                        <button class="action-button" type="button" disabled>
+
+                            <i class="fa-solid fa-file-arrow-down"></i>
+
+                            <span>Statements</span>
+
+                        </button>
+
+
+                        <button class="action-button" type="button" disabled>
+
+                            <i class="fa-solid fa-headset"></i>
+
+                            <span>Support</span>
+
+                        </button>
+
+                    </div>
+
+                    <p class="feature-notice">
+                        These controls are visual investment account only.
+                    </p>
+
+                </section>
+
+
+
+                <!-- TRANSACTION HISTORY -->
+                <section class="transactions-section" id="transactions">
+
+
+                    <div class="section-header">
+
+                        <div>
+                            <h2>Recent Transactions</h2>
+
+                            <p>
+                                account activity
+                            </p>
+                        </div>
+
+                        <a href="#transactions">
+                            View All
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+
+                    <!-- TRANSACTION TABLE -->
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Transaction</th>
+                                    <th>Reference</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Amount</th>
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon deposit">
+                                                <i class="fa-solid fa-arrow-down"></i>
+                                            </div>
+
+                                            <div>
+                                                <h4>Transfer</h4>
+                                                <span>payment</span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>Salary</td>
+
+                                    <td>Jan 1, 2026</td>
+
+                                    <td>
+                                        <span class="transaction-status">
+                                            Recevied
+                                        </span>
+                                    </td>
+
+                                    <td class="positive-amount">
+                                        +$20,000.00
+                                    </td>
+
+                                </tr>
+
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon transfer">
+                                                <i class="fa-solid fa-arrow-up"></i>
+                                            </div>
+
+                                            <div>
+                                                <h4>Transfer</h4>
+                                                <span>Outgoing payment</span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>Credit Dividend</td>
+
+                                    <td>Nov 30, 2026</td>
+
+                                    <td>
+                                        <span class="transaction-status">
+                                            sent-yesterday
+                                        </span>
+                                    </td>
+
+                                    <td class="negative-amount">
+                                        -$850.00
+                                    </td>
+
+                                </tr>
+
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon payment">
+                                                <i class="fa-solid fa-credit-card"></i>
+                                            </div>
+
+                                            <div>
+                                                <h4>Payment</h4>
+                                                <span>Card payment</span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>Maintenance service charge</td>
+
+                                    <td>Nov 28, 2026</td>
+
+                                    <td>
+                                        <span class="transaction-status">
+                                            sent-yesterday
+                                        </span>
+                                    </td>
+
+                                    <td class="negative-amount">
+                                        -$120.00
+                                    </td>
+
+                                </tr>
+
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="transaction-name">
+                                            <div class="transaction-icon deposit">
+                                                <i class="fa-solid fa-arrow-down"></i>
+                                            </div>
+
+                                            <div>
+                                                <h4>Deposit</h4>
+                                                <span>payment</span>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>#148721#Xefer To 11009876542</td>
+
+                                    <td>Nov 25, 2026</td>
+
+                                    <td>
+                                        <span class="transaction-status">
+                                            successful
+                                        </span>
+                                    </td>
+
+                                    <td class="positive-amount">
+                                        +$1,500.00
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- ACCOUNT INFORMATION -->
+                <section class="account-information" id="accounts">
+
+                    <div class="section-header">
+
+                        <div>
+                            <h2>Account Information</h2>
+                            <p>details</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="account-info-grid">
+
+                        <div class="info-item">
+                            <span>Account Holder</span>
+                            <h4>Alexander Morgan</h4>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Account Type</span>
+                            <h4>Checking & Savings</h4>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Currency</span>
+                            <h4>USD - US Dollar</h4>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Account Status</span>
+                            <h4>Only</h4>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- FOOTER -->
+                <footer class="dashboard-footer">
+
+                    <p>
+                        United State Military Savings Banking @.
+                    </p>
+                    <span>© 2026 American Bankers | Association</a></span>
+
+                </footer>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+
+    <div id="restrictionModal" class="modal">
+        <div class="modal-content">
+
+            <div class="loan-heading">
+                <i class="fas fa-landmark"></i>
+                <h2>Military Loan & Repayment Program</h2>
+            </div>
+
+            <h3>Transfer Notice</h3>
+
+            <p>
+                Before proceeding, please review your
+                outstanding loan repayment information.
+            </p>
+
+            <div class="loan-details">
+
+                <div>
+                    <span>Outstanding Loan</span>
+                    <strong>$5,000.00</strong>
+                </div>
+
+                <div>
+                    <span>Monthly Repayment</span>
+                    <strong>$250.00</strong>
+                </div>
+
+                <div>
+                    <span>Repayment Schedule</span>
+                    <strong>Monthly</strong>
+                </div>
+
+            </div>
+
+            <p>
+                Please note:Your transfer cannot proceed at this stage.
+                Please review the Military Loan & Repayment Program information before continuing.
+            </p>
+
+            <button type="button" onclick="closeRestriction()">
+                Close
+            </button>
+
+        </div>
+    </div>
+
+    </div>
+
+
+    <div id="transferAmountModal" class="modal">
+        <div class="modal-content">
+            <h2>Transfer Funds</h2>
+            <p>Enter an amount.</p>
+
+            <form id="transferAmountForm">
+                <label for="transferAmount">($USD)</label>
+
+                <input type="number" id="transferAmount" placeholder="Enter amount" min="1" step="0.01" required>
+
+                <button type="submit">Continue</button>
+                <button type="button" onclick="closeTransferAmount()">
+                    Cancel
+                </button>
+            </form>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+
+</body>
+
